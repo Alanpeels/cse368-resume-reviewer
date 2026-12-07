@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Reviewer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <header class="page-header">
+            <h1>Resume Reviewer</h1>
+            <p class="subtitle">Analyze your qualifications and tailor your resume to your next opportunity.</p>
+        </header>
+
+        <hr class="divider">
+
+        <section aria-label="Document Inputs">
+            <div id="input-error" class="alert alert-error" role="alert" hidden></div>
+
+            <div class="grid-two">
+                <div class="card">
+                    <h2>Resume</h2>
+                    <div class="file-upload-group">
+                        <label for="resume-file" class="field-label">Upload Resume (PDF or TXT)</label>
+                        <div class="file-row">
+                            <input type="file" id="resume-file" accept=".pdf,.txt" class="file-input">
+                            <button type="button" id="resume-clear-btn" class="btn-link" hidden>Clear</button>
+                        </div>
+                        <p id="resume-file-status" class="file-status"></p>
+                    </div>
+                    <div class="field-group">
+                        <label for="resume-text" class="field-label">Or paste Resume</label>
+                        <textarea id="resume-text" rows="12" placeholder="Paste your resume text here..."></textarea>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>Job Description</h2>
+                    <div class="file-upload-group">
+                        <label for="job-file" class="field-label">Upload Job Description (PDF or TXT)</label>
+                        <div class="file-row">
+                            <input type="file" id="job-file" accept=".pdf,.txt" class="file-input">
+                            <button type="button" id="job-clear-btn" class="btn-link" hidden>Clear</button>
+                        </div>
+                        <p id="job-file-status" class="file-status"></p>
+                    </div>
+                    <div class="field-group">
+                        <label for="job-text" class="field-label">Or paste Job Description</label>
+                        <textarea id="job-text" rows="12" placeholder="Paste the job description here..."></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-bar">
+                <button type="button" id="analyze-btn" class="btn btn-primary btn-full">Analyze Resume</button>
+            </div>
+
+            <div id="analyze-loading" class="loading-box" aria-live="polite" hidden>
+                <span class="spinner" aria-hidden="true"></span>
+                <span>Analyzing resume...</span>
+            </div>
+
+            <div id="analyze-error" class="alert alert-error" role="alert" hidden></div>
+        </section>
+
+        <section id="analysis-results" class="results-section" aria-label="Resume Analysis" hidden>
+            <hr class="divider">
+            <h2>Resume Analysis</h2>
+
+            <div class="card score-card">
+                <div class="score-header">
+                    <span class="score-label">Match Score</span>
+                    <span id="match-score-value" class="score-value">0 / 100</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="match-score-track">
+                    <div id="match-score-bar" class="progress-fill"></div>
+                </div>
+                <p class="disclaimer">This score is an estimate, not a hiring probability.</p>
+            </div>
+
+            <div class="card">
+                <h3>Overall Assessment</h3>
+                <p id="overall-assessment" class="pre-wrap"></p>
+            </div>
+
+            <div class="grid-two">
+                <div class="card card-green">
+                    <h3 class="accent-green">Matching Skills</h3>
+                    <ul id="matching-skills" class="result-list"></ul>
+                </div>
+
+                <div class="card card-orange">
+                    <h3 class="accent-orange">Missing Qualifications</h3>
+                    <ul id="missing-qualifications" class="result-list"></ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Relevant Experience</h3>
+                <ul id="relevant-experience" class="result-list"></ul>
+            </div>
+
+            <div class="card">
+                <h3>Recommendations</h3>
+                <ul id="recommendations" class="result-list"></ul>
+            </div>
+
+            <div class="card">
+                <h3>Suggested Keywords</h3>
+                <ul id="suggested-keywords" class="result-list"></ul>
+            </div>
+
+            <details class="json-details">
+                <summary>JSON Response</summary>
+                <pre id="analysis-json"></pre>
+            </details>
+        </section>
+
+        <hr class="divider">
+
+        <section class="assistant-section" aria-label="Resume Improvement Assistant">
+            <h2>Resume Improvement Assistant</h2>
+            <p class="subtitle">Improve individual sections of your resume based on the job description.</p>
+
+            <div class="card">
+                <div class="field-group">
+                    <label for="section-select" class="field-label">Select a section to improve</label>
+                    <select id="section-select">
+                        {% for section in sections %}
+                        <option value="{{ section }}">{{ section }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <button type="button" id="improve-btn" class="btn btn-primary btn-full">Improve Resume</button>
+            </div>
+
+            <div id="improve-loading" class="loading-box" aria-live="polite" hidden>
+                <span class="spinner" aria-hidden="true"></span>
+                <span>Improving resume...</span>
+            </div>
+
+            <div id="improve-error" class="alert alert-error" role="alert" hidden></div>
+
+            <div id="improvement-results" class="results-section" hidden>
+                <div class="grid-two">
+                    <div class="card">
+                        <h3>Original Version</h3>
+                        <p id="original-section" class="pre-wrap"></p>
+                    </div>
+
+                    <div class="card card-green">
+                        <h3 class="accent-green">Improved Version</h3>
+                        <p id="improved-section" class="pre-wrap"></p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Explanation</h3>
+                    <p id="improvement-explanation" class="pre-wrap"></p>
+                </div>
+
+                <div class="card">
+                    <h3>Suggested Keywords</h3>
+                    <ul id="improvement-keywords" class="result-list"></ul>
+                </div>
+
+                <p class="disclaimer">Check all suggested changes for accuracy.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,13 +1,31 @@
-
-import requests
-import streamlit as st
 import json
+import requests
+from flask import Flask, jsonify, render_template, request
 from pypdf import PdfReader
+
+app = Flask(__name__)
+
+OLLAMA_URL = "http://localhost:11434/api/generate"
+MODEL_NAME = "llama3.2:3b"
+SECTIONS = [
+    "Professional Summary",
+    "Work Experience",
+    "Projects",
+    "Technical Skills",
+    "Education",
+]
 
 
 def extract_text(file):
-    if file.name.lower().endswith(".pdf"):
-        reader = PdfReader(file)
+    """Extract text from an uploaded PDF or TXT file."""
+    filename = (file.filename or "").lower()
+    if not (filename.endswith(".pdf") or filename.endswith(".txt")):
+        raise ValueError("Unsupported file format. Please upload a PDF or TXT file.")
+
+    file.stream.seek(0)
+
+    if filename.endswith(".pdf"):
+        reader = PdfReader(file.stream)
         text = ""
 
         for page in reader.pages:
@@ -15,7 +33,7 @@ def extract_text(file):
 
         return text
 
-    return file.getvalue().decode("utf-8", errors="replace")
+    return file.read().decode("utf-8", errors="replace")
 
 
 # Create a prompt using the resume and job description
@@ -107,17 +125,17 @@ def create_improvement_prompt(resume, job_description, section):
 # Send the prompt to the local Ollama model
 def generate_response(prompt):
     response = requests.post(
-        "http://localhost:11434/api/generate",
+        OLLAMA_URL,
         json={
-            "model": "llama3.2:3b",
+            "model": MODEL_NAME,
             "prompt": prompt,
             "stream": False,
             "format": "json",
             "options": {
                 "temperature": 0.1
-            }
+            },
         },
-        timeout=300
+        timeout=300,
     )
 
     response.raise_for_status()
@@ -130,154 +148,121 @@ def generate_response(prompt):
     return result
 
 
-def display_items(items):
-    if not items:
-        st.write("None identified.")
-    elif isinstance(items, list):
-        for item in items:
-            st.write("- " + str(item))
-    else:
-        st.write(items)
+def get_documents_from_request():
+    """Read resume and job description text from JSON or multipart form data."""
+    if request.is_json:
+        data = request.get_json(silent=True) or {}
+        resume = data.get("resume", "")
+        job_description = data.get("job_description", "")
+        section = data.get("section", "")
+        return str(resume), str(job_description), str(section)
+
+    resume = request.form.get("resume", "")
+    job_description = request.form.get("job_description", "")
+    section = request.form.get("section", "")
+
+    resume_file = request.files.get("resume_file")
+    if resume_file and resume_file.filename:
+        resume = extract_text(resume_file)
+
+    job_file = request.files.get("job_file")
+    if job_file and job_file.filename:
+        job_description = extract_text(job_file)
+
+    return resume, job_description, section
 
 
-def document_input(title, key):
-    st.header(title)
-
-    file = st.file_uploader(
-        "Upload " + title,
-        type=["pdf", "txt"],
-        key=key + "_file"
-    )
-
-    text = st.text_area(
-        "Or paste " + title,
-        height=250,
-        key=key + "_text"
-    )
-
-    if file is not None:
-        text = extract_text(file)
-
-    return text
+@app.route("/")
+def index():
+    return render_template("index.html", sections=SECTIONS)
 
 
-# User interface
-st.set_page_config(
-    page_title="AI Resume Reviewer",
-    layout="wide"
-)
+@app.route("/extract", methods=["POST"])
+def extract():
+    uploaded_file = request.files.get("file")
+    if not uploaded_file or not uploaded_file.filename:
+        return jsonify({"error": "No file was uploaded."}), 400
 
-st.title("AI Resume Reviewer")
-st.write("Compare your resume against a job description.")
-
-col1, col2 = st.columns(2)
-
-try:
-    with col1:
-        resume = document_input("Resume", "resume")
-
-    with col2:
-        job_description = document_input("Job Description", "job")
-
-except Exception as e:
-    st.error("Unable to read document: " + str(e))
-    st.stop()
+    try:
+        text = extract_text(uploaded_file)
+        return jsonify({"text": text, "filename": uploaded_file.filename})
+    except Exception as exc:
+        return jsonify({"error": f"Unable to read document: {exc}"}), 400
 
 
-if st.button("Analyze Resume"):
+@app.route("/analyze", methods=["POST"])
+def analyze():
+    try:
+        resume, job_description, _ = get_documents_from_request()
+    except Exception as exc:
+        return jsonify({"error": f"Unable to read document: {exc}"}), 400
+
     if not resume.strip() or not job_description.strip():
-        st.warning("Please enter a resume and job description.")
+        return jsonify({"error": "Please enter a resume and job description."}), 400
 
-    else:
+    try:
+        prompt = create_review_prompt(resume, job_description)
+        result = generate_response(prompt)
+
         try:
-            with st.spinner("Analyzing resume..."):
-                prompt = create_review_prompt(resume, job_description)
-                result = generate_response(prompt)
+            score = int(float(result.get("match_score", 0)))
+        except (TypeError, ValueError):
+            score = 0
 
-            st.header("Resume Analysis")
-
-            score = int(result["match_score"])
-            score = max(0, min(100, score))
-
-            st.metric("Match Score", str(score) + "/100")
-            st.progress(score / 100)
-
-            st.caption("This score is an estimate, not a hiring probability.")
-
-            st.subheader("Overall Assessment")
-            st.write(result.get("overall_assessment", ""))
-
-            col1, col2 = st.columns(2)
-
-            with col1:
-                st.subheader("Matching Skills")
-                display_items(result.get("matching_skills", []))
-
-            with col2:
-                st.subheader("Missing Qualifications")
-                display_items(result.get("missing_qualifications", []))
-
-            st.subheader("Relevant Experience")
-            display_items(result.get("relevant_experience", []))
-
-            st.subheader("Recommendations")
-            display_items(result.get("recommendations", []))
-
-            st.subheader("Suggested Keywords")
-            display_items(result.get("suggested_keywords", []))
-
-            with st.expander("JSON Response"):
-                st.json(result)
-
-        except Exception as e:
-            st.error("Analysis failed: " + str(e))
+        result["match_score"] = max(0, min(100, score))
+        return jsonify(result)
+    except requests.exceptions.ConnectionError:
+        return (
+            jsonify(
+                {
+                    "error": (
+                        "Could not connect to Ollama at http://localhost:11434. "
+                        "Make sure Ollama is running and the llama3.2:3b model is available."
+                    )
+                }
+            ),
+            502,
+        )
+    except requests.exceptions.Timeout:
+        return jsonify({"error": "The request to Ollama timed out. Please try again."}), 504
+    except Exception as exc:
+        return jsonify({"error": f"Analysis failed: {exc}"}), 500
 
 
-# Advanced Feature: Resume Improvement Assistant
-st.divider()
-st.header("Resume Improvement Assistant")
+@app.route("/improve", methods=["POST"])
+def improve():
+    try:
+        resume, job_description, section = get_documents_from_request()
+    except Exception as exc:
+        return jsonify({"error": f"Unable to read document: {exc}"}), 400
 
-section = st.selectbox(
-    "Select a section to improve",
-    [
-        "Professional Summary",
-        "Work Experience",
-        "Projects",
-        "Technical Skills",
-        "Education"
-    ]
-)
-
-if st.button("Improve Resume"):
     if not resume.strip() or not job_description.strip():
-        st.warning("Please enter a resume and job description.")
+        return jsonify({"error": "Please enter a resume and job description."}), 400
 
-    else:
-        try:
-            with st.spinner("Improving resume..."):
-                prompt = create_improvement_prompt(
-                    resume, job_description, section
-                )
+    if section not in SECTIONS:
+        return jsonify({"error": "Please select a valid resume section."}), 400
 
-                result = generate_response(prompt)
+    try:
+        prompt = create_improvement_prompt(resume, job_description, section)
+        result = generate_response(prompt)
+        return jsonify(result)
+    except requests.exceptions.ConnectionError:
+        return (
+            jsonify(
+                {
+                    "error": (
+                        "Could not connect to Ollama at http://localhost:11434. "
+                        "Make sure Ollama is running and the llama3.2:3b model is available."
+                    )
+                }
+            ),
+            502,
+        )
+    except requests.exceptions.Timeout:
+        return jsonify({"error": "The request to Ollama timed out. Please try again."}), 504
+    except Exception as exc:
+        return jsonify({"error": f"Improvement failed: {exc}"}), 500
 
-            col1, col2 = st.columns(2)
 
-            with col1:
-                st.subheader("Original Version")
-                st.write(result.get("original_section", ""))
-
-            with col2:
-                st.subheader("Improved Version")
-                st.write(result.get("improved_section", ""))
-
-            st.subheader("Explanation")
-            st.write(result.get("explanation", ""))
-
-            st.subheader("Suggested Keywords")
-            display_items(result.get("suggested_keywords", []))
-
-            st.caption("Check all suggested changes for accuracy.")
-
-        except Exception as e:
-            st.error("Improvement failed: " + str(e))
+if __name__ == "__main__":
+    app.run(debug=True)
