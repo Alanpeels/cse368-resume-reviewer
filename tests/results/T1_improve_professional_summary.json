@@ -1,0 +1,16 @@
+{
+  "original_section": "Professional Summary",
+  "improved_section": "Highly motivated and detail-oriented Junior Full-Stack Developer with experience in Python, JavaScript, and React. Proven track record of building scalable web applications and REST APIs. Seeking a challenging role where I can apply my skills to deliver high-quality solutions.",
+  "explanation": "The original section was rewritten to better match the job description by highlighting the candidate's relevant skills and experience. The new section emphasizes the candidate's ability to build scalable web applications and REST APIs, which are key requirements for the Junior Full-Stack Developer role. The tone is also more concise and action-oriented.",
+  "suggested_keywords": [
+    "scalable web applications",
+    "REST APIs",
+    "full-stack development",
+    "Python",
+    "JavaScript",
+    "React",
+    "API design",
+    "database management",
+    "CI/CD pipelines"
+  ]
+}

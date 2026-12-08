@@ -1,0 +1,45 @@
+{
+  "overall_assessment": "The resume is well-structured, but it lacks specific details and concrete examples to demonstrate Priya's skills and experience. The education section is fictional, which may raise concerns about the accuracy of the resume.",
+  "matching_skills": [
+    "Python",
+    "Tableau",
+    "SQL",
+    "Microsoft Excel",
+    "A/B testing",
+    "Google Analytics"
+  ],
+  "missing_qualifications": [
+    "M.S. in Computer Science, Machine Learning or a related field",
+    "3+ years of experience building machine learning systems",
+    "Experience with PyTorch or TensorFlow",
+    "Experience with MLOps tools (MLflow, Kubeflow, or similar)",
+    "Experience with cloud platforms (AWS preferred)",
+    "Experience with large language models or NLP",
+    "Publications in machine learning conferences"
+  ],
+  "relevant_experience": [
+    "Data Analyst, Greenleaf Retail Co. (fictional) - July 2024 to present",
+    "Marketing Intern, Greenleaf Retail Co. (fictional) - Summer 2023"
+  ],
+  "recommendations": [
+    "Add specific details about projects and accomplishments to demonstrate skills and experience.",
+    "Include relevant education and certifications.",
+    "Emphasize transferable skills, such as data analysis and visualization.",
+    "Consider adding relevant tools and technologies to the skills section.",
+    "Highlight any relevant coursework or training programs.",
+    "Quantify achievements and impact wherever possible."
+  ],
+  "suggested_keywords": [
+    "Machine Learning Engineer",
+    "Deep learning models",
+    "MLOps pipelines",
+    "AWS SageMaker",
+    "Docker",
+    "Kubernetes",
+    "PyTorch",
+    "TensorFlow",
+    "MLflow",
+    "Kubeflow"
+  ],
+  "match_score": 30
+}

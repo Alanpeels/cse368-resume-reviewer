@@ -1,0 +1,22 @@
+Entry-Level Web Developer - Maple Street Digital (fictional)
+
+Maple Street Digital builds websites and web apps for small businesses. We welcome career changers and bootcamp graduates.
+
+Responsibilities
+- Build and maintain client websites with HTML, CSS and JavaScript
+- Develop front-end features in React
+- Build simple back-end APIs with Node.js and Express
+- Communicate with clients to understand their needs
+- Use Git for version control
+
+Required qualifications
+- Solid knowledge of HTML, CSS and JavaScript
+- Experience with React
+- Experience with Node.js
+- Familiarity with Git
+- Good communication skills
+
+Preferred qualifications
+- Experience with TypeScript
+- Experience with a database such as MongoDB or PostgreSQL
+- A portfolio of web projects

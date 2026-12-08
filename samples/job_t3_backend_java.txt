@@ -1,0 +1,21 @@
+Backend Software Engineer - Crestline Financial Technologies (fictional)
+
+Responsibilities
+- Design and build backend services in Java using Spring Boot
+- Develop and maintain REST APIs consumed by web and mobile clients
+- Write SQL and work with PostgreSQL and Redis
+- Deploy and operate services on AWS
+- Participate in code reviews and on-call rotations
+
+Required qualifications
+- B.S. in Computer Science or equivalent experience
+- 2+ years of professional software development experience
+- Strong Java programming skills
+- Experience with Spring Boot
+- Experience with relational databases and SQL
+- Experience with Git and CI/CD
+
+Preferred qualifications
+- Experience with microservices and message queues (Kafka)
+- Experience with Docker and Kubernetes
+- Experience in the financial services industry

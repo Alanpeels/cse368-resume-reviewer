@@ -1,0 +1,32 @@
+{
+  "overall_assessment": "The resume is well-structured, but it lacks specific details and concrete examples to demonstrate the candidate's skills and experience. The candidate's background in mathematics education and their experience as a high school teacher are not directly relevant to the job description.",
+  "matching_skills": [
+    "JavaScript",
+    "Node.js",
+    "Express",
+    "HTML",
+    "CSS",
+    "Git"
+  ],
+  "missing_qualifications": [
+    "Experience with React",
+    "Experience with a database such as MongoDB or PostgreSQL",
+    "Portfolio of web projects",
+    "TypeScript"
+  ],
+  "relevant_experience": [
+    "High School Math Teacher, Riverside Central School District (fictional)"
+  ],
+  "recommendations": [
+    "Consider adding specific examples of projects that demonstrate the candidate's skills in web development, such as the Classroom Quiz App. Also, highlight the candidate's experience with version control using Git.",
+    "Emphasize the candidate's communication skills, as they are mentioned in the job description as a required qualification."
+  ],
+  "suggested_keywords": [
+    "React",
+    "MongoDB",
+    "PostgreSQL",
+    "TypeScript",
+    "Version control"
+  ],
+  "match_score": 40
+}

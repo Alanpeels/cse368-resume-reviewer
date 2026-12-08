@@ -1,0 +1,31 @@
+{
+  "original_section": "Work Experience",
+  "improved_section": "Software Development Experience",
+  "explanation": "The original section was rewritten to focus on the candidate's software development experience, highlighting their technical skills and achievements in a more concise manner. The title was changed to 'Software Development Experience' to better match the job description. The original section was also reorganized to prioritize the most relevant experience for the Junior Full-Stack Developer role.",
+  "suggested_keywords": [
+    "software development",
+    "full-stack",
+    "API",
+    "database",
+    "testing",
+    "CI/CD",
+    "Docker",
+    "AWS",
+    "Python",
+    "JavaScript",
+    "React",
+    "Flask",
+    "PostgreSQL",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Postman",
+    "pytest",
+    "unit testing",
+    "automated testing",
+    "code reviews",
+    "CI/CD pipelines",
+    "GitHub Actions",
+    "TypeScript"
+  ]
+}

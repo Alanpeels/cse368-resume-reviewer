@@ -1,0 +1,24 @@
+SAMANTHA OKAFOR
+Albany, NY | sam.okafor@example.com | github.com/sokafor-example
+
+EDUCATION
+Full-Stack Web Development Certificate, CodeBridge Bootcamp (fictional), 2026
+B.A. Mathematics Education, Hudson Valley University (fictional), 2019
+
+TECHNICAL SKILLS
+JavaScript, Node.js, Express, MongoDB, HTML, CSS, Git
+
+PROJECTS
+Classroom Quiz App - Node.js, Express, MongoDB
+- Web app where teachers create quizzes and students answer them in the browser
+- Built REST API routes with Express and stored quiz data in MongoDB
+
+Personal Portfolio Site - HTML, CSS, JavaScript
+- Responsive portfolio site with a contact form
+
+WORK EXPERIENCE
+High School Math Teacher, Riverside Central School District (fictional) - 2019 to 2025
+- Taught algebra and geometry to classes of about 30 students
+- Created lesson plans and online assignments in Google Classroom
+- Coordinated the school math club and organized a regional competition
+- Mentored two student teachers

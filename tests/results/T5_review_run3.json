@@ -1,0 +1,38 @@
+{
+  "overall_assessment": "The resume is well-structured and highlights the candidate's technical skills and experience. However, it lacks specific details and achievements in the work experience section, which could make it less competitive.",
+  "matching_skills": [
+    "Python",
+    "JavaScript",
+    "SQL",
+    "React",
+    "Flask",
+    "PostgreSQL",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Postman"
+  ],
+  "missing_qualifications": [
+    "Experience with Docker",
+    "Experience with AWS (EC2, S3, Lambda)",
+    "Experience with CI/CD pipelines (GitHub Actions)",
+    "Experience with TypeScript"
+  ],
+  "relevant_experience": [
+    "Software Engineering Intern",
+    "Teaching Assistant"
+  ],
+  "recommendations": [
+    "Consider adding specific metrics or achievements in the work experience section, such as 'Improved API response time by 30%' or 'Increased code coverage by 25%'.",
+    "Emphasize transferable skills, such as communication and problem-solving, in the teaching assistant role.",
+    "Highlight any relevant projects or personal initiatives that demonstrate the candidate's skills and interests."
+  ],
+  "suggested_keywords": [
+    "API development",
+    "Database design",
+    "Front-end development",
+    "Back-end development",
+    "Testing and debugging"
+  ],
+  "match_score": 60
+}

@@ -1,0 +1,32 @@
+{
+  "overall_assessment": "The resume does not align with the job description, as the candidate lacks relevant experience and qualifications for a Backend Software Engineer position.",
+  "matching_skills": [],
+  "missing_qualifications": [
+    "B.S. in Computer Science",
+    "2+ years of professional software development experience",
+    "Strong Java programming skills",
+    "Experience with Spring Boot",
+    "Experience with relational databases and SQL",
+    "Experience with Git and CI/CD",
+    "Experience with microservices and message queues (Kafka)",
+    "Experience with Docker and Kubernetes",
+    "Experience in the financial services industry"
+  ],
+  "relevant_experience": [],
+  "recommendations": [
+    "Highlight transferable skills from retail management experience, such as team leadership and inventory management, to demonstrate potential for software development.",
+    "Consider taking courses or obtaining certifications to bridge the gap between retail management and software development.",
+    "Emphasize any relevant projects or personal coding experience to demonstrate potential for software development."
+  ],
+  "suggested_keywords": [
+    "java programming",
+    "spring boot",
+    "relational databases",
+    "sql",
+    "git",
+    "ci/cd",
+    "java development",
+    "software development"
+  ],
+  "match_score": 0
+}

@@ -1,0 +1,16 @@
+{
+  "original_section": "Work Experience",
+  "improved_section": "Software Development Experience\nBackend Software Engineer, Crestline Financial Technologies (fictional) - 2020 to present\n- Designed and built backend services in Java using Spring Boot\n- Developed and maintained REST APIs consumed by web and mobile clients\n- Wrote SQL and worked with PostgreSQL and Redis\n- Deployed and operated services on AWS\n- Participated in code reviews and on-call rotations\nAssistant Store Manager, Harbor Home Goods (fictional) - 2016 to 2020\n- Supervised opening and closing shifts\n- Trained new cashiers on the point-of-sale system",
+  "explanation": "The original Work Experience section was rewritten to better match the job description. The section was reorganized to highlight the candidate's software development experience, and the tasks and responsibilities were rephrased to use strong action verbs and concise descriptions. The original section was not entirely rewritten, as the candidate's experience as a store manager was not directly relevant to the job description. Instead, the section was reorganized to focus on the candidate's transferable skills, such as supervision and training.",
+  "suggested_keywords": [
+    "Java",
+    "Spring Boot",
+    "REST APIs",
+    "SQL",
+    "PostgreSQL",
+    "Redis",
+    "AWS",
+    "Code reviews",
+    "CI/CD"
+  ]
+}

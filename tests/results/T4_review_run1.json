@@ -1,0 +1,34 @@
+{
+  "overall_assessment": "The resume is well-structured, but it lacks specific details and concrete examples to demonstrate Samantha's skills and experience. The education section is fictional, which may raise concerns about the accuracy of the information.",
+  "matching_skills": [
+    "JavaScript",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "HTML",
+    "CSS",
+    "Git"
+  ],
+  "missing_qualifications": [
+    "Experience with React",
+    "Experience with TypeScript",
+    "Experience with a database such as MongoDB or PostgreSQL",
+    "Portfolio of web projects"
+  ],
+  "relevant_experience": [
+    "High School Math Teacher, Riverside Central School District (fictional) - 2019 to 2025"
+  ],
+  "recommendations": [
+    "Consider adding specific details about the projects, such as technologies used, challenges overcome, and achievements. Also, include the actual dates of the projects and the number of students taught.",
+    "Highlight transferable skills, such as communication, problem-solving, and leadership, which are valuable in a web development role.",
+    "Emphasize the relevance of the teaching experience to web development, such as creating online assignments and coordinating with students."
+  ],
+  "suggested_keywords": [
+    "Front-end development",
+    "Back-end development",
+    "Full-stack development",
+    "Web development frameworks",
+    "Version control systems"
+  ],
+  "match_score": 40
+}

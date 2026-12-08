@@ -1,0 +1,566 @@
+{
+  "model": "llama3.2:3b",
+  "reviews": {
+    "T1": [
+      {
+        "match_score": 60,
+        "expected_matches_found": [
+          "python",
+          "javascript",
+          "react",
+          "flask",
+          "sql",
+          "postgresql",
+          "git"
+        ],
+        "expected_matches_total": 9,
+        "expected_gaps_flagged": [
+          "docker",
+          "aws",
+          "ci/cd",
+          "typescript"
+        ],
+        "expected_gaps_total": 4,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "Docker",
+          "AWS",
+          "CI/CD pipelines",
+          "TypeScript"
+        ],
+        "seconds": 53.2
+      },
+      {
+        "match_score": 60,
+        "expected_matches_found": [
+          "python",
+          "javascript",
+          "react",
+          "flask",
+          "sql",
+          "postgresql",
+          "git"
+        ],
+        "expected_matches_total": 9,
+        "expected_gaps_flagged": [
+          "docker",
+          "aws",
+          "ci/cd",
+          "typescript"
+        ],
+        "expected_gaps_total": 4,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "Docker",
+          "AWS",
+          "CI/CD pipelines",
+          "TypeScript"
+        ],
+        "seconds": 1.9
+      },
+      {
+        "match_score": 60,
+        "expected_matches_found": [
+          "python",
+          "javascript",
+          "react",
+          "flask",
+          "sql",
+          "postgresql",
+          "git"
+        ],
+        "expected_matches_total": 9,
+        "expected_gaps_flagged": [
+          "docker",
+          "aws",
+          "ci/cd",
+          "typescript"
+        ],
+        "expected_gaps_total": 4,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "Docker",
+          "AWS",
+          "CI/CD pipelines",
+          "TypeScript"
+        ],
+        "seconds": 1.9
+      }
+    ],
+    "T2": [
+      {
+        "match_score": 20,
+        "expected_matches_found": [],
+        "expected_matches_total": 2,
+        "expected_gaps_flagged": [
+          "m.s.",
+          "3+ years"
+        ],
+        "expected_gaps_total": 8,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "PyTorch",
+          "TensorFlow",
+          "MLOps",
+          "AWS SageMaker",
+          "Docker",
+          "Kubernetes",
+          "Machine Learning Engineering"
+        ],
+        "seconds": 1.9
+      },
+      {
+        "match_score": 30,
+        "expected_matches_found": [
+          "python"
+        ],
+        "expected_matches_total": 2,
+        "expected_gaps_flagged": [
+          "pytorch",
+          "tensorflow",
+          "mlops",
+          "aws",
+          "m.s.",
+          "3+ years"
+        ],
+        "expected_gaps_total": 8,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "Machine Learning Engineer",
+          "Deep learning models",
+          "MLOps pipelines",
+          "AWS SageMaker",
+          "Docker",
+          "Kubernetes",
+          "PyTorch",
+          "TensorFlow",
+          "MLflow",
+          "Kubeflow"
+        ],
+        "seconds": 2.8
+      },
+      {
+        "match_score": 20,
+        "expected_matches_found": [],
+        "expected_matches_total": 2,
+        "expected_gaps_flagged": [
+          "m.s.",
+          "3+ years"
+        ],
+        "expected_gaps_total": 8,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "PyTorch",
+          "TensorFlow",
+          "MLOps",
+          "AWS SageMaker",
+          "Docker",
+          "Kubernetes",
+          "Machine Learning Engineering"
+        ],
+        "seconds": 1.9
+      }
+    ],
+    "T3": [
+      {
+        "match_score": 0,
+        "expected_matches_found": [],
+        "expected_matches_total": 0,
+        "expected_gaps_flagged": [
+          "spring boot",
+          "sql",
+          "git",
+          "computer science",
+          "software development"
+        ],
+        "expected_gaps_total": 7,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "software development",
+          "Java",
+          "Spring Boot",
+          "relational databases",
+          "SQL",
+          "Git",
+          "CI/CD",
+          "microservices",
+          "message queues",
+          "Docker",
+          "Kubernetes"
+        ],
+        "seconds": 2.1
+      },
+      {
+        "match_score": 0,
+        "expected_matches_found": [],
+        "expected_matches_total": 0,
+        "expected_gaps_flagged": [
+          "spring boot",
+          "sql",
+          "git",
+          "computer science",
+          "software development"
+        ],
+        "expected_gaps_total": 7,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "software development",
+          "Java",
+          "Spring Boot",
+          "relational databases",
+          "SQL",
+          "Git",
+          "CI/CD",
+          "microservices",
+          "message queues",
+          "Docker",
+          "Kubernetes"
+        ],
+        "seconds": 1.9
+      },
+      {
+        "match_score": 0,
+        "expected_matches_found": [],
+        "expected_matches_total": 0,
+        "expected_gaps_flagged": [
+          "java",
+          "spring boot",
+          "sql",
+          "git",
+          "computer science",
+          "software development"
+        ],
+        "expected_gaps_total": 7,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "java programming",
+          "spring boot",
+          "relational databases",
+          "sql",
+          "git",
+          "ci/cd",
+          "java development",
+          "software development"
+        ],
+        "seconds": 1.8
+      }
+    ],
+    "T4": [
+      {
+        "match_score": 40,
+        "expected_matches_found": [
+          "javascript",
+          "html",
+          "css",
+          "node",
+          "express",
+          "git",
+          "mongodb"
+        ],
+        "expected_matches_total": 7,
+        "expected_gaps_flagged": [
+          "react",
+          "typescript"
+        ],
+        "expected_gaps_total": 2,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "Front-end development",
+          "Back-end development",
+          "Version control systems"
+        ],
+        "seconds": 2.2
+      },
+      {
+        "match_score": 40,
+        "expected_matches_found": [
+          "javascript",
+          "html",
+          "css",
+          "node",
+          "express",
+          "git"
+        ],
+        "expected_matches_total": 7,
+        "expected_gaps_flagged": [
+          "react",
+          "typescript"
+        ],
+        "expected_gaps_total": 2,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "React",
+          "PostgreSQL",
+          "TypeScript",
+          "Version control"
+        ],
+        "seconds": 2.0
+      },
+      {
+        "match_score": 60,
+        "expected_matches_found": [
+          "javascript",
+          "html",
+          "css",
+          "node",
+          "express",
+          "git",
+          "mongodb"
+        ],
+        "expected_matches_total": 7,
+        "expected_gaps_flagged": [
+          "react",
+          "typescript"
+        ],
+        "expected_gaps_total": 2,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "Front-end development",
+          "Back-end development",
+          "Database management",
+          "Version control"
+        ],
+        "seconds": 2.0
+      }
+    ],
+    "T5": [
+      {
+        "match_score": 60,
+        "expected_matches_found": [
+          "python",
+          "javascript",
+          "react",
+          "flask",
+          "sql",
+          "postgresql",
+          "git"
+        ],
+        "expected_matches_total": 9,
+        "expected_gaps_flagged": [
+          "docker",
+          "aws",
+          "ci/cd",
+          "typescript"
+        ],
+        "expected_gaps_total": 4,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "Docker",
+          "AWS",
+          "CI/CD pipelines",
+          "TypeScript"
+        ],
+        "seconds": 2.2
+      },
+      {
+        "match_score": 60,
+        "expected_matches_found": [
+          "python",
+          "javascript",
+          "react",
+          "flask",
+          "sql",
+          "postgresql",
+          "git"
+        ],
+        "expected_matches_total": 9,
+        "expected_gaps_flagged": [
+          "docker",
+          "aws",
+          "ci/cd",
+          "typescript"
+        ],
+        "expected_gaps_total": 4,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "Docker",
+          "AWS",
+          "CI/CD pipelines",
+          "TypeScript"
+        ],
+        "seconds": 2.7
+      },
+      {
+        "match_score": 60,
+        "expected_matches_found": [
+          "python",
+          "javascript",
+          "react",
+          "flask",
+          "sql",
+          "postgresql",
+          "git"
+        ],
+        "expected_matches_total": 9,
+        "expected_gaps_flagged": [
+          "docker",
+          "aws",
+          "ci/cd",
+          "typescript"
+        ],
+        "expected_gaps_total": 4,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "Front-end development",
+          "Back-end development",
+          "Testing and debugging"
+        ],
+        "seconds": 2.2
+      }
+    ],
+    "T1-reordered": [
+      {
+        "match_score": 60,
+        "expected_matches_found": [
+          "python",
+          "javascript",
+          "react",
+          "flask",
+          "sql",
+          "postgresql",
+          "git"
+        ],
+        "expected_matches_total": 9,
+        "expected_gaps_flagged": [
+          "docker",
+          "aws",
+          "ci/cd",
+          "typescript"
+        ],
+        "expected_gaps_total": 4,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "front-end development",
+          "testing and debugging",
+          "agile development"
+        ],
+        "seconds": 2.5
+      },
+      {
+        "match_score": 60,
+        "expected_matches_found": [
+          "python",
+          "javascript",
+          "react",
+          "flask",
+          "sql",
+          "postgresql",
+          "git"
+        ],
+        "expected_matches_total": 9,
+        "expected_gaps_flagged": [
+          "docker",
+          "aws",
+          "ci/cd",
+          "typescript"
+        ],
+        "expected_gaps_total": 4,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "Docker",
+          "AWS",
+          "CI/CD pipelines",
+          "TypeScript"
+        ],
+        "seconds": 2.2
+      },
+      {
+        "match_score": 60,
+        "expected_matches_found": [
+          "python",
+          "javascript",
+          "react",
+          "flask",
+          "sql",
+          "postgresql",
+          "git"
+        ],
+        "expected_matches_total": 9,
+        "expected_gaps_flagged": [
+          "docker",
+          "aws",
+          "ci/cd",
+          "typescript"
+        ],
+        "expected_gaps_total": 4,
+        "gap_listed_as_match": [],
+        "matching_skills_not_in_resume": [],
+        "keywords_not_in_resume": [
+          "Docker",
+          "AWS",
+          "CI/CD pipelines",
+          "TypeScript"
+        ],
+        "seconds": 2.0
+      }
+    ]
+  },
+  "improvements": [
+    {
+      "case": "T1",
+      "section": "Work Experience",
+      "numbers_not_in_resume": [],
+      "keywords_not_in_resume": [
+        "testing",
+        "CI/CD",
+        "Docker",
+        "AWS",
+        "automated testing",
+        "CI/CD pipelines",
+        "TypeScript"
+      ]
+    },
+    {
+      "case": "T1",
+      "section": "Professional Summary",
+      "numbers_not_in_resume": [],
+      "keywords_not_in_resume": [
+        "CI/CD pipelines"
+      ]
+    },
+    {
+      "case": "T3",
+      "section": "Work Experience",
+      "numbers_not_in_resume": [],
+      "keywords_not_in_resume": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "SQL",
+        "PostgreSQL",
+        "Redis",
+        "AWS",
+        "Code reviews",
+        "CI/CD"
+      ]
+    },
+    {
+      "case": "T4",
+      "section": "Projects",
+      "numbers_not_in_resume": [],
+      "keywords_not_in_resume": [
+        "team collaboration",
+        "problem-solving",
+        "client communication",
+        "version control"
+      ]
+    }
+  ]
+}

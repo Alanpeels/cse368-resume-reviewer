@@ -1,0 +1,36 @@
+{
+  "overall_assessment": "The resume is well-structured and highlights the candidate's technical skills and experience. However, it lacks specific examples and metrics to demonstrate the impact of their work.",
+  "matching_skills": [
+    "Python",
+    "JavaScript",
+    "SQL",
+    "React",
+    "Flask",
+    "PostgreSQL",
+    "Git",
+    "VS Code",
+    "Postman"
+  ],
+  "missing_qualifications": [
+    "Experience with Docker",
+    "Experience with AWS (EC2, S3, Lambda)",
+    "Experience with CI/CD pipelines (GitHub Actions)",
+    "Experience with TypeScript"
+  ],
+  "relevant_experience": [
+    "Software Engineering Intern",
+    "Teaching Assistant"
+  ],
+  "recommendations": [
+    "Consider adding specific metrics or achievements to demonstrate the impact of their work.",
+    "Emphasize transferable skills, such as problem-solving and communication, to make the candidate a more competitive candidate.",
+    "Highlight any relevant certifications or training programs to demonstrate expertise in specific technologies."
+  ],
+  "suggested_keywords": [
+    "Docker",
+    "AWS",
+    "CI/CD pipelines",
+    "TypeScript"
+  ],
+  "match_score": 60
+}

@@ -1,0 +1,23 @@
+Machine Learning Engineer - Northwind AI (fictional)
+
+We are looking for a Machine Learning Engineer to train, deploy and monitor deep learning models in production.
+
+Responsibilities
+- Design and train deep learning models with PyTorch or TensorFlow
+- Build MLOps pipelines for training, evaluation and deployment
+- Deploy models to production on AWS SageMaker
+- Containerize services with Docker and orchestrate them with Kubernetes
+- Monitor model performance and data drift
+
+Required qualifications
+- M.S. in Computer Science, Machine Learning or a related field
+- 3+ years of experience building machine learning systems
+- Strong Python programming skills
+- Experience with PyTorch or TensorFlow
+- Experience with MLOps tools (MLflow, Kubeflow, or similar)
+- Experience with cloud platforms (AWS preferred)
+
+Preferred qualifications
+- Experience with large language models or NLP
+- Experience with Kubernetes
+- Publications in machine learning conferences

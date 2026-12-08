@@ -1,0 +1,24 @@
+Junior Full-Stack Developer - Brightpath Software (fictional)
+
+About the role
+Brightpath Software is hiring a Junior Full-Stack Developer to build features for our customer web portal.
+
+Responsibilities
+- Develop REST APIs in Python (Flask or Django)
+- Build responsive front-end features in React
+- Design and query relational databases (PostgreSQL)
+- Write automated tests and take part in code reviews
+- Deploy services with Docker to AWS
+
+Required qualifications
+- Bachelor's degree in Computer Science or a related field (or graduating within 6 months)
+- Experience with Python and JavaScript
+- Experience with React
+- Experience with SQL and relational databases
+- Familiarity with Git
+
+Preferred qualifications
+- Experience with Docker
+- Experience with AWS (EC2, S3, Lambda)
+- Experience with CI/CD pipelines (GitHub Actions)
+- Experience with TypeScript

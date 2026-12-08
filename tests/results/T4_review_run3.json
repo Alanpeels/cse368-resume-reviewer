@@ -1,0 +1,36 @@
+{
+  "overall_assessment": "The resume is well-structured, but it lacks specific details and concrete examples to demonstrate Samantha's skills and experience. The education section is fictional, which may raise concerns about the accuracy of the resume.",
+  "matching_skills": [
+    "JavaScript",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "HTML",
+    "CSS",
+    "Git"
+  ],
+  "missing_qualifications": [
+    "Experience with React",
+    "Experience with a database such as MongoDB or PostgreSQL",
+    "TypeScript",
+    "Portfolio of web projects"
+  ],
+  "relevant_experience": [
+    "High School Math Teacher",
+    "Classroom Quiz App"
+  ],
+  "recommendations": [
+    "Add specific details about the projects, such as technologies used, challenges overcome, and achievements.",
+    "Include concrete examples of teaching experience, such as lesson plans, online assignments, and student feedback.",
+    "Consider adding relevant certifications or training programs to demonstrate expertise in web development.",
+    "Create a portfolio of web projects to showcase skills and experience."
+  ],
+  "suggested_keywords": [
+    "Front-end development",
+    "Back-end development",
+    "API design",
+    "Database management",
+    "Version control"
+  ],
+  "match_score": 60
+}

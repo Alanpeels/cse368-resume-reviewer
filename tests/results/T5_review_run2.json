@@ -1,0 +1,38 @@
+{
+  "overall_assessment": "The resume is well-structured and highlights the candidate's technical skills and experience. However, it lacks specific details and achievements in the work experience section, which could make it less competitive.",
+  "matching_skills": [
+    "Python",
+    "JavaScript",
+    "SQL",
+    "React",
+    "Flask",
+    "PostgreSQL",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Postman"
+  ],
+  "missing_qualifications": [
+    "Experience with Docker",
+    "Experience with AWS (EC2, S3, Lambda)",
+    "Experience with CI/CD pipelines (GitHub Actions)",
+    "Experience with TypeScript"
+  ],
+  "relevant_experience": [
+    "Software Engineering Intern",
+    "Teaching Assistant"
+  ],
+  "recommendations": [
+    "Consider adding specific metrics or achievements from the Software Engineering Internship, such as 'Improved API response time by 30%' or 'Reduced bugs reported by 25%'.",
+    "Emphasize the teaching experience by highlighting soft skills, such as communication, teamwork, and problem-solving.",
+    "Include relevant tools and technologies used in the projects, such as 'Used Docker to deploy the Flask application' or 'Implemented user authentication using React and PostgreSQL'.",
+    "Quantify the experience in the projects, such as 'Built and deployed the full-stack web app in 3 months' or 'Improved the app's performance by 20% through optimization'."
+  ],
+  "suggested_keywords": [
+    "Docker",
+    "AWS",
+    "CI/CD pipelines",
+    "TypeScript"
+  ],
+  "match_score": 60
+}

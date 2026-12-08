@@ -1,0 +1,32 @@
+JORDAN AVERY
+Buffalo, NY | jordan.avery@example.com | github.com/javery-example
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, SQL, Java
+Frameworks: Flask, React
+Databases: PostgreSQL, SQLite
+Tools: Git, GitHub, VS Code, Postman
+
+Teaching Assistant, Department of Computer Science - January 2026 to May 2026
+- Held weekly office hours for 40 students in an introductory Python course
+- Graded programming assignments and gave written feedback
+
+PROJECTS
+Campus Study Room Finder - Flask, React, SQLite
+- Full-stack web app that shows free study rooms on campus
+- Implemented user login and a REST API used by the React front end
+
+Expense Splitter - Python, PostgreSQL
+- Command-line app that splits shared expenses between roommates
+
+WORK EXPERIENCE
+Software Engineering Intern, Lakeside Logistics (fictional), Buffalo, NY - June 2026 to August 2026
+- Built REST API endpoints in Flask for an internal shipment-tracking dashboard
+- Wrote SQL queries and PostgreSQL migrations for the shipment database
+- Created React components for the dashboard front end
+- Wrote unit tests with pytest and fixed bugs reported by the operations team
+
+EDUCATION
+State University of New York, B.S. Computer Science, expected May 2027
+GPA: 3.6/4.0
+Relevant coursework: Data Structures, Databases, Software Engineering, Web Applications

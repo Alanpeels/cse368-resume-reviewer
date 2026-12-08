@@ -1,0 +1,26 @@
+{
+  "overall_assessment": "The resume is well-structured, but it lacks specific details and concrete achievements in the field of Machine Learning Engineering. It highlights Priya's skills and experience in data analysis, but it's unclear how they can be directly applied to the Machine Learning Engineer role.",
+  "matching_skills": [],
+  "missing_qualifications": [
+    "M.S. in Computer Science, Machine Learning or a related field",
+    "3+ years of experience building machine learning systems",
+    "Experience with large language models or NLP",
+    "Publications in machine learning conferences"
+  ],
+  "relevant_experience": [],
+  "recommendations": [
+    "Emphasize concrete achievements and metrics in data analysis and A/B testing",
+    "Highlight transferable skills from data analysis to Machine Learning Engineering, such as data wrangling and visualization",
+    "Consider adding relevant projects or certifications in Machine Learning Engineering"
+  ],
+  "suggested_keywords": [
+    "PyTorch",
+    "TensorFlow",
+    "MLOps",
+    "AWS SageMaker",
+    "Docker",
+    "Kubernetes",
+    "Machine Learning Engineering"
+  ],
+  "match_score": 20
+}

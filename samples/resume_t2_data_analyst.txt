@@ -1,0 +1,26 @@
+PRIYA NANDAKUMAR
+Rochester, NY | priya.n@example.com
+
+SUMMARY
+Data analyst with 2 years of experience turning sales and marketing data into dashboards and reports.
+
+EDUCATION
+B.S. Statistics, Northern State College (fictional), 2024
+
+SKILLS
+SQL, Microsoft Excel (pivot tables, VLOOKUP), Tableau, Python (pandas, matplotlib), A/B testing, Google Analytics
+
+WORK EXPERIENCE
+Data Analyst, Greenleaf Retail Co. (fictional) - July 2024 to present
+- Built weekly Tableau dashboards for regional sales managers
+- Wrote SQL queries against the company data warehouse to report on promotions
+- Analyzed A/B tests of email campaigns and presented results to the marketing team
+- Automated a monthly Excel report with Python and pandas
+
+Marketing Intern, Greenleaf Retail Co. (fictional) - Summer 2023
+- Cleaned customer survey data in Excel and summarized findings
+
+PROJECTS
+Customer Churn Analysis - Python, pandas
+- Explored a public telecom dataset and identified factors linked to customer churn
+- Fit a logistic regression model with scikit-learn as part of a statistics course
