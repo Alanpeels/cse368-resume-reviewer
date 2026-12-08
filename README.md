@@ -1,13 +1,13 @@
 # Resume Reviewer
 
-A local web application built with Flask, HTML, CSS, and vanilla JavaScript that evaluates resumes against job descriptions and suggests targeted section improvements using a local Ollama model (`llama3.2:3b`).
+A local Streamlit web application that analyzes resumes against job descriptions and suggests targeted section improvements using a local Ollama model (`llama3.2:3b`).
 
 ## Features
 
-- **Resume & Job Description Input**: Paste text directly or upload `.pdf` and `.txt` files.
+- **Resume & Job Description Input**: Upload `.pdf` or `.txt` files or paste text directly.
 - **Resume Analysis**: Displays an estimated match score (0–100) with a progress bar, overall assessment, matching skills, missing qualifications, relevant experience, recommendations, and suggested keywords.
-- **Resume Improvement Assistant**: Rewrites a selected resume section (`Professional Summary`, `Work Experience`, `Projects`, `Technical Skills`, or `Education`) to better align with the job description while preserving analysis results.
-- **Local AI Privacy**: Sends prompts exclusively to your local Ollama server at `http://localhost:11434/api/generate`.
+- **Resume Improvement Assistant**: Rewrites a selected resume section (`Professional Summary`, `Work Experience`, `Projects`, `Technical Skills`, or `Education`) to better match the job description while preserving your analysis results.
+- **Local AI**: Sends prompts to your local Ollama server at `http://localhost:11434/api/generate`.
 
 ## Prerequisites
 
@@ -20,32 +20,17 @@ A local web application built with Flask, HTML, CSS, and vanilla JavaScript that
 
 ## Setup and Running
 
-1. Create and activate a virtual environment (optional, recommended):
-   ```bash
-   python -m venv venv
-   # Windows
+1. Activate the virtual environment:
+   ```powershell
    venv\Scripts\activate
-   # macOS / Linux
-   source venv/bin/activate
    ```
 
-2. Install dependencies:
-   ```bash
+2. Install dependencies (if needed):
+   ```powershell
    pip install -r requirements.txt
    ```
 
-3. Start the application:
-   ```bash
-   python app.py
+3. Run the Streamlit app:
+   ```powershell
+   streamlit run app.py
    ```
-
-4. Open `http://127.0.0.1:5000` in your browser.
-
-## Project Structure
-
-- `app.py` — Flask server, PDF/TXT extraction, prompt generation, and Ollama integration
-- `templates/index.html` — Page structure
-- `static/style.css` — Styling and responsive layout
-- `static/script.js` — Client-side file upload handling, API requests, and DOM rendering
-- `requirements.txt` — Python dependencies
-- `.gitignore` — Git ignore rules
